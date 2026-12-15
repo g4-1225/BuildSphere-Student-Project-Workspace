@@ -1,0 +1,27 @@
+{
+  "name": "buildsphere",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BuildSphere — Student Project Workspace (React + Supabase)",
+  "scripts": {
+    "predev": "node scripts/setup-db.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "db:setup": "node scripts/setup-db.mjs --force --strict"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "pg": "8.23.1",
+    "vite": "5.4.11"
+  }
+}

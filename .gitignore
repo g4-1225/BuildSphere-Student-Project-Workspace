@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+
+# Secrets: never commit your Supabase keys
+.env
+.env.local
+.env.*.local
